@@ -1,0 +1,15 @@
+{
+    "name": "bridge2006",
+    "user_num": 1146,
+    "problem_num": 129255,
+    "skill_num": 564,
+    "group_num": 512,
+    "org_max_len": 9765,
+    "min_len": 10,
+    "min_len_max_user_num": -1,
+    "max_user_num": -1,
+    "min_skill_inters": -1,
+    "min_problem_inters": -1,
+    "test_frac": 0.2,
+    "folds": 5
+}

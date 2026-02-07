@@ -1,0 +1,436 @@
+Changing axis bounds,0
+Changing axis intervals,1
+Choose Graphical Refl-v,2
+Choose Graphical a,3
+Choose Graphical h,4
+Choose Graphical k,5
+"Convert unit, mixed~~Entering a given",6
+"Convert unit, standard~~Entering a given",7
+Correctly placing points,8
+Define Variable,9
+Edit Algebraic a,10
+Edit Algebraic h,11
+Edit Algebraic k,12
+Edit Algebraic refl-v,13
+Entering a computed linear value,14
+"Entering a computed linear value~~Using simple numbers~~Using small numbers~~Find Y, positive slope",15
+"Entering a computed quadratic value~~Using simple numbers~~Using small numbers~~Find Y, any form",16
+Entering a given,17
+Entering a given linear value~~Entering a given,18
+Entering a given quadratic value~~Entering a given,19
+"Entering a given~~Convert unit, mixed",20
+"Entering a given~~Convert unit, multiplier",21
+"Entering a given~~Convert unit, standard",22
+Entering a given~~Entering a given linear value,23
+Entering a given~~Entering a given quadratic value,24
+"Entering a point~~Negative Constant, GLF",25
+"Entering a point~~Positive Constants, GLF",26
+"Entering a point~~Positive Constants, SIF",27
+"Entering a point~~Positive Constants, SIF~~Positive Constants, GLF",28
+"Entering slope, GLF~~Positive Constants, GLF",29
+"Entering slope, SIF~~Positive Constants, SIF",30
+Entering the slope,31
+Entering the y-intercept,32
+"Entering x-intercept, GLF~~Negative Constant, GLF",33
+"Entering x-intercept, GLF~~Positive Constants, GLF",34
+"Entering x-intercept, SIF~~Positive Constants, SIF",35
+"Entering y-intercept, GLF~~Negative Constant, GLF",36
+"Entering y-intercept, GLF~~Positive Constants, GLF",37
+"Entering y-intercept, SIF~~Negative Constant, SIF",38
+"Entering y-intercept, SIF~~Positive Constants, SIF",39
+Excluding the line when shading~~Shading SIF equation with negative slope~~Shading less than,40
+Excluding the line when shading~~Shading SIF equation with positive slope~~Shading greater than,41
+Excluding the line when shading~~Shading SIF equation with positive slope~~Shading greater than~~Including the line when shading~~Shading SIF equation with negative slope~~Shading less than,42
+Excluding the line when shading~~Shading SIF equation with positive slope~~Shading less than,43
+Excluding the line when shading~~Shading greater than~~Shading GLF equation with negative slope,44
+Excluding the line when shading~~Shading greater than~~Shading GLF equation with positive slope,45
+Excluding the line when shading~~Shading greater than~~Shading SIF equation with negative slope,46
+Excluding the line when shading~~Shading less than,47
+Excluding the line when shading~~Shading less than~~Shading GLF equation with negative slope,48
+Excluding the line when shading~~Shading less than~~Shading GLF equation with positive slope,49
+"Find X, Simple~~Using difficult numbers~~Using small numbers",50
+"Find X, Simple~~Using large numbers~~Using difficult numbers",51
+"Find X, Simple~~Using large numbers~~Using simple numbers",52
+"Find X, Simple~~Using simple numbers~~Using small numbers",53
+"Find X, negative slope~~Using difficult numbers~~Using large numbers",54
+"Find X, negative slope~~Using difficult numbers~~Using small numbers",55
+"Find X, negative slope~~Using simple numbers~~Using large numbers",56
+"Find X, negative slope~~Using simple numbers~~Using small numbers",57
+"Find X, positive slope~~Using difficult numbers~~Using large numbers",58
+"Find X, positive slope~~Using difficult numbers~~Using small numbers",59
+"Find X, positive slope~~Using simple numbers~~Using large numbers",60
+"Find X, positive slope~~Using simple numbers~~Using small numbers",61
+"Find Y, Simple~~Using large numbers~~Using difficult numbers",62
+"Find Y, Simple~~Using simple numbers~~Using large numbers",63
+"Find Y, Simple~~Using simple numbers~~Using small numbers",64
+"Find Y, Simple~~Using simple numbers~~Using small numbers~~Entering a computed linear value",65
+"Find Y, Simple~~Using small numbers~~Using difficult numbers",66
+"Find Y, any form~~Entering a computed quadratic value~~Using simple numbers~~Using small numbers",67
+"Find Y, any form~~Using simple numbers~~Using large numbers",68
+"Find Y, any form~~Using small numbers~~Using difficult numbers",69
+"Find Y, negative slope~~Using simple numbers~~Using large numbers",70
+"Find Y, negative slope~~Using simple numbers~~Using small numbers",71
+"Find Y, positive slope~~Entering a computed linear value~~Using simple numbers~~Using small numbers",72
+"Find Y, positive slope~~Using difficult numbers~~Using small numbers",73
+"Find Y, positive slope~~Using simple numbers~~Using large numbers",74
+"Find Y, positive slope~~Using simple numbers~~Using small numbers",75
+Identify Parent Curve,76
+Identify Parent Description,77
+Identify Parent Equation,78
+Identifying units,79
+Including the line when shading~~Shading GLF equation with positive slope~~Shading greater than,80
+Including the line when shading~~Shading SIF equation with negative slope~~Shading less than,81
+Including the line when shading~~Shading SIF equation with positive slope~~Shading greater than,82
+Including the line when shading~~Shading less than~~Shading GLF equation with negative slope,83
+Including the line when shading~~Shading less than~~Shading GLF equation with positive slope,84
+Labelling point of intersection,85
+Labelling the axes,86
+"Negative Constant, GLF",87
+"Negative Constant, GLF~~Entering a point",88
+"Negative Constant, GLF~~Entering slope, GLF",89
+"Negative Constant, GLF~~Entering x-intercept, GLF",90
+"Negative Constant, GLF~~Entering y-intercept, GLF",91
+"Negative Constant, SIF",92
+"Negative Constant, SIF~~Entering a point",93
+"Negative Constant, SIF~~Entering a point~~Positive Constants, SIF",94
+"Negative Constant, SIF~~Entering slope, SIF",95
+"Negative Constant, SIF~~Entering x-intercept, SIF",96
+"Negative Constant, SIF~~Entering y-intercept, SIF",97
+"Negative Constant, SIF~~Positive Constants, SIF",98
+Placing coordinate point,99
+"Positive Constants, GLF",100
+"Positive Constants, GLF~~Entering a point",101
+"Positive Constants, GLF~~Entering slope, GLF",102
+"Positive Constants, GLF~~Entering y-intercept, GLF",103
+"Positive Constants, SIF",104
+"Positive Constants, SIF~~Entering y-intercept, SIF",105
+Setting the slope,106
+Setting the y-intercept,107
+Shading GLF equation with negative slope~~Including the line when shading~~Shading less than,108
+Shading GLF equation with positive slope~~Excluding the line when shading~~Shading greater than,109
+Shading GLF equation with positive slope~~Excluding the line when shading~~Shading less than,110
+Shading GLF equation with positive slope~~Shading greater than~~Including the line when shading,111
+Shading SIF equation with negative slope~~Shading less than~~Excluding the line when shading,112
+Shading SIF equation with negative slope~~Shading less than~~Including the line when shading,113
+Shading SIF equation with positive slope~~Including the line when shading~~Shading less than,114
+Shading SIF equation with positive slope~~Shading greater than~~Excluding the line when shading,115
+Shading SIF equation with positive slope~~Shading greater than~~Including the line when shading,116
+Shading SIF equation with positive slope~~Shading less than~~Excluding the line when shading,117
+Shading greater than~~Excluding the line when shading~~Shading SIF equation with positive slope,118
+Shading greater than~~Including the line when shading,119
+Shading greater than~~Including the line when shading~~Shading GLF equation with negative slope,120
+Shading greater than~~Including the line when shading~~Shading GLF equation with positive slope,121
+Shading greater than~~Including the line when shading~~Shading SIF equation with positive slope,122
+Shading greater than~~Shading GLF equation with positive slope~~Excluding the line when shading,123
+Shading less than~~Including the line when shading~~Shading SIF equation with negative slope,124
+"Using difficult numbers~~Find Y, Simple~~Using small numbers",125
+"Using difficult numbers~~Find Y, any form~~Using small numbers",126
+"Using difficult numbers~~Using large numbers~~Find X, positive slope",127
+"Using difficult numbers~~Using large numbers~~Write expression, negative slope",128
+"Using difficult numbers~~Using small numbers~~Find X, Simple",129
+"Using difficult numbers~~Using small numbers~~Find X, negative slope",130
+"Using difficult numbers~~Using small numbers~~Find X, positive slope",131
+"Using difficult numbers~~Using small numbers~~Find Y, positive slope",132
+"Using difficult numbers~~Using small numbers~~Write expression, negative slope",133
+"Using difficult numbers~~Using small numbers~~Write expression, positive slope",134
+"Using difficult numbers~~Write expression, initial and change~~Using small numbers",135
+"Using difficult numbers~~Write expression, ratio~~Using small numbers",136
+"Using large numbers~~Find X, negative slope~~Using difficult numbers",137
+"Using large numbers~~Find X, negative slope~~Using simple numbers",138
+"Using large numbers~~Find X, positive slope~~Using difficult numbers",139
+"Using large numbers~~Find X, positive slope~~Using simple numbers",140
+"Using large numbers~~Find Y, Simple~~Using simple numbers",141
+"Using large numbers~~Find Y, any form~~Using simple numbers",142
+"Using large numbers~~Find Y, negative slope~~Using difficult numbers",143
+"Using large numbers~~Find Y, negative slope~~Using simple numbers",144
+"Using large numbers~~Find Y, positive slope~~Using difficult numbers",145
+"Using large numbers~~Find Y, positive slope~~Using simple numbers",146
+"Using large numbers~~Using difficult numbers~~Write expression, initial and change",147
+"Using large numbers~~Using difficult numbers~~Write expression, initial and point",148
+"Using large numbers~~Using difficult numbers~~Write expression, positive slope",149
+"Using large numbers~~Using difficult numbers~~Write expression, ratio",150
+"Using large numbers~~Using difficult numbers~~Write expression, two points",151
+"Using large numbers~~Using simple numbers~~Find X, Simple",152
+"Using large numbers~~Using simple numbers~~Write expression, positive slope",153
+"Using large numbers~~Write expression, initial and point~~Using simple numbers",154
+"Using large numbers~~Write expression, negative slope~~Using difficult numbers",155
+"Using large numbers~~Write expression, negative slope~~Using simple numbers",156
+"Using simple numbers~~Entering a given~~Using large numbers~~Find X, positive slope",157
+"Using simple numbers~~Entering a given~~Using large numbers~~Find X, positive slope~~Convert unit, mixed",158
+"Using simple numbers~~Find X, Simple~~Using large numbers",159
+"Using simple numbers~~Using large numbers~~Find X, negative slope",160
+"Using simple numbers~~Using large numbers~~Find X, positive slope",161
+"Using simple numbers~~Using large numbers~~Find Y, Simple",162
+"Using simple numbers~~Using large numbers~~Find Y, any form",163
+"Using simple numbers~~Using large numbers~~Find Y, negative slope",164
+"Using simple numbers~~Using large numbers~~Find Y, positive slope",165
+"Using simple numbers~~Using large numbers~~Write expression, initial and change",166
+"Using simple numbers~~Using large numbers~~Write expression, initial and point",167
+"Using simple numbers~~Using large numbers~~Write expression, negative slope",168
+"Using simple numbers~~Using large numbers~~Write expression, two points",169
+"Using simple numbers~~Using small numbers~~Entering a given~~Find X, Simple",170
+"Using simple numbers~~Using small numbers~~Find X, Simple",171
+"Using simple numbers~~Using small numbers~~Find X, Simple~~Using large numbers~~Find X, positive slope",172
+"Using simple numbers~~Using small numbers~~Find X, negative slope",173
+"Using simple numbers~~Using small numbers~~Find X, positive slope",174
+"Using simple numbers~~Using small numbers~~Find Y, Simple",175
+"Using simple numbers~~Using small numbers~~Find Y, any form",176
+"Using simple numbers~~Using small numbers~~Find Y, any form~~Entering a computed quadratic value",177
+"Using simple numbers~~Using small numbers~~Find Y, negative slope",178
+"Using simple numbers~~Using small numbers~~Find Y, positive slope",179
+"Using simple numbers~~Using small numbers~~Find Y, positive slope~~Entering a computed linear value",180
+"Using simple numbers~~Using small numbers~~Write expression, initial and change",181
+"Using simple numbers~~Using small numbers~~Write expression, initial and point",182
+"Using simple numbers~~Using small numbers~~Write expression, negative slope",183
+"Using simple numbers~~Using small numbers~~Write expression, positive slope",184
+"Using simple numbers~~Using small numbers~~Write expression, positive slope~~Using large numbers",185
+"Using simple numbers~~Using small numbers~~Write expression, quadratic",186
+"Using simple numbers~~Using small numbers~~Write expression, two points",187
+"Using simple numbers~~Write expression, positive slope~~Using large numbers",188
+"Using small numbers~~Find X, Simple~~Using difficult numbers",189
+"Using small numbers~~Find X, Simple~~Using simple numbers",190
+"Using small numbers~~Find X, negative slope~~Using difficult numbers",191
+"Using small numbers~~Find X, negative slope~~Using simple numbers",192
+"Using small numbers~~Find X, positive slope~~Using difficult numbers",193
+"Using small numbers~~Find X, positive slope~~Using simple numbers",194
+"Using small numbers~~Find Y, Simple~~Using simple numbers",195
+"Using small numbers~~Find Y, any form~~Entering a computed quadratic value~~Using simple numbers",196
+"Using small numbers~~Find Y, any form~~Using simple numbers",197
+"Using small numbers~~Find Y, negative slope~~Using difficult numbers",198
+"Using small numbers~~Find Y, negative slope~~Using simple numbers",199
+"Using small numbers~~Find Y, positive slope~~Entering a computed linear value~~Using simple numbers",200
+"Using small numbers~~Find Y, positive slope~~Using difficult numbers",201
+"Using small numbers~~Find Y, positive slope~~Using simple numbers",202
+"Using small numbers~~Using difficult numbers~~Find Y, Simple",203
+"Using small numbers~~Using difficult numbers~~Find Y, any form",204
+"Using small numbers~~Using difficult numbers~~Write expression, initial and change",205
+"Using small numbers~~Using difficult numbers~~Write expression, initial and point",206
+"Using small numbers~~Using difficult numbers~~Write expression, ratio",207
+"Using small numbers~~Using difficult numbers~~Write expression, two points",208
+"Using small numbers~~Write expression, initial and point~~Using simple numbers",209
+"Using small numbers~~Write expression, negative slope~~Using difficult numbers",210
+"Using small numbers~~Write expression, negative slope~~Using simple numbers",211
+"Using small numbers~~Write expression, positive slope~~Using difficult numbers",212
+"Using small numbers~~Write expression, positive slope~~Using simple numbers",213
+"Using small numbers~~Write expression, quadratic~~Using simple numbers",214
+"Using small numbers~~Write expression, two points~~Using simple numbers",215
+"Write expression, initial and change~~Using small numbers~~Using difficult numbers",216
+"Write expression, initial and point~~Using simple numbers~~Using large numbers",217
+"Write expression, negative slope~~Using difficult numbers~~Using large numbers",218
+"Write expression, negative slope~~Using difficult numbers~~Using small numbers",219
+"Write expression, negative slope~~Using simple numbers~~Using large numbers",220
+"Write expression, negative slope~~Using simple numbers~~Using small numbers",221
+"Write expression, positive slope~~Using difficult numbers~~Using small numbers",222
+"Write expression, positive slope~~Using large numbers~~Using difficult numbers",223
+"Write expression, positive slope~~Using large numbers~~Using simple numbers",224
+"Write expression, positive slope~~Using simple numbers~~Using small numbers",225
+"Write expression, quadratic~~Using simple numbers~~Using small numbers",226
+"Write expression, ratio~~Using small numbers~~Using difficult numbers",227
+"Write expression, two points~~Using simple numbers~~Using large numbers",228
+"Write expression, two points~~Using simple numbers~~Using small numbers",229
+"[SkillRule: Add/Subtract; [Typein Skill: {Isolate positive; Isolate negative; Remove constant; Consolidate vars, no coeff; Consolidate vars with coeff; Consolidate vars, any}]]",230
+"[SkillRule: Add/Subtract; [Typein Skill: {Isolate positive; Isolate negative; Remove constant; Consolidate vars, no coeff; Consolidate vars with coeff; Consolidate vars, any}]]~~[SkillRule: Consolidate vars with coeff; CLT]",231
+"[SkillRule: Add/Subtract; [Typein Skill: {Isolate positive; Isolate negative; Remove constant; Consolidate vars, no coeff; Consolidate vars with coeff; Consolidate vars, any}]]~~[SkillRule: Consolidate vars with coeff; CLT]~~[SkillRule: Consolidate vars, any; {Combine variables to right, sub; Combine variables to right, add; Combine variables to right, gen; Combine variables to right; Combine variables to left, add; Combine variables to left, sub; Combine variables to left, gen; ax+b=cx; ax+b=cx, move left; ax+b=cx+d, pos; ax+b=cx+d, neg; ax+b=cx+d, move right; ax+b=cx+d, move two; ax+b=cx+d, move two2; x+b=cx+d, pos; x+b=cx+d, neg; x+b=cx+d, move right; x+b=cx+d, move two; x+b=cx+d, move two2; ax+b=x+d, pos; ax+b=x+d, neg; ax+b=x+d, move right; ax+b=x+d, move two; ax+b=x+d, move two2; x+b=x+d, pos; x+b=x+d, neg; x+b=x+d, move right; x+b=x+d, move two; x+b=x+d, move two2}]",232
+"[SkillRule: Add/Subtract; [Typein Skill: {Isolate positive; Isolate negative; Remove constant; Consolidate vars, no coeff; Consolidate vars with coeff; Consolidate vars, any}]]~~[SkillRule: Consolidate vars, any; {Combine variables to right, sub; Combine variables to right, add; Combine variables to right, gen; Combine variables to right; Combine variables to left, add; Combine variables to left, sub; Combine variables to left, gen; ax+b=cx; ax+b=cx, move left; ax+b=cx+d, pos; ax+b=cx+d, neg; ax+b=cx+d, move right; ax+b=cx+d, move two; ax+b=cx+d, move two2; x+b=cx+d, pos; x+b=cx+d, neg; x+b=cx+d, move right; x+b=cx+d, move two; x+b=cx+d, move two2; ax+b=x+d, pos; ax+b=x+d, neg; ax+b=x+d, move right; ax+b=x+d, move two; ax+b=x+d, move two2; x+b=x+d, pos; x+b=x+d, neg; x+b=x+d, move right; x+b=x+d, move two; x+b=x+d, move two2}]",233
+"[SkillRule: Add/Subtract; [Typein Skill: {Isolate positive; Isolate negative; Remove constant; Consolidate vars, no coeff; Consolidate vars with coeff; Consolidate vars, any}]]~~[SkillRule: Consolidate vars, no coeff; CLT]",234
+"[SkillRule: Apply Exponent; {Expand Exponents; eval radical; Expand Exponents, radical}]",235
+[SkillRule: Calculate Eliminate Parens; [Typein Skill: Eliminate Parens]],236
+[SkillRule: Calculate negative coefficient; [Typein Skill: Make variable positive]],237
+[SkillRule: Calculate negative coefficient; [Typein Skill: Make variable positive]]~~[SkillRule: invert-mult; {ivm}],238
+[SkillRule: Consolidate vars with coeff; CLT],239
+"[SkillRule: Consolidate vars with coeff; CLT]~~[SkillRule: Add/Subtract; [Typein Skill: {Isolate positive; Isolate negative; Remove constant; Consolidate vars, no coeff; Consolidate vars with coeff; Consolidate vars, any}]]",240
+"[SkillRule: Consolidate vars with coeff; CLT]~~[SkillRule: Consolidate vars, any; {Combine variables to right, sub; Combine variables to right, add; Combine variables to right, gen; Combine variables to right; Combine variables to left, add; Combine variables to left, sub; Combine variables to left, gen; ax+b=cx; ax+b=cx, move left; ax+b=cx+d, pos; ax+b=cx+d, neg; ax+b=cx+d, move right; ax+b=cx+d, move two; ax+b=cx+d, move two2; x+b=cx+d, pos; x+b=cx+d, neg; x+b=cx+d, move right; x+b=cx+d, move two; x+b=cx+d, move two2; ax+b=x+d, pos; ax+b=x+d, neg; ax+b=x+d, move right; ax+b=x+d, move two; ax+b=x+d, move two2; x+b=x+d, pos; x+b=x+d, neg; x+b=x+d, move right; x+b=x+d, move two; x+b=x+d, move two2}]",241
+[SkillRule: Consolidate vars with coeff; CLT]~~[SkillRule: Extract to consolidate vars; {factor; factorb; factorc; factord}],242
+"[SkillRule: Consolidate vars with coeff; CLT]~~[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]",243
+"[SkillRule: Consolidate vars with coeff; CLT]~~[SkillRule: Select Multiply/Divide, nested; {MT; MT no fraction coeff}]",244
+"[SkillRule: Consolidate vars with coeff; CLT]~~[SkillRule: Variable in denominator; {a/x=[anything]; a/x=b; a/x=b, sophisticated}]",245
+"[SkillRule: Consolidate vars, any; {Combine variables to right, sub; Combine variables to right, add; Combine variables to right, gen; Combine variables to right; Combine variables to left, add; Combine variables to left, sub; Combine variables to left, gen; ax+b=cx; ax+b=cx, move left; ax+b=cx+d, pos; ax+b=cx+d, neg; ax+b=cx+d, move right; ax+b=cx+d, move two; ax+b=cx+d, move two2; x+b=cx+d, pos; x+b=cx+d, neg; x+b=cx+d, move right; x+b=cx+d, move two; x+b=cx+d, move two2; ax+b=x+d, pos; ax+b=x+d, neg; ax+b=x+d, move right; ax+b=x+d, move two; ax+b=x+d, move two2; x+b=x+d, pos; x+b=x+d, neg; x+b=x+d, move right; x+b=x+d, move two; x+b=x+d, move two2}]",246
+"[SkillRule: Consolidate vars, any; {Combine variables to right, sub; Combine variables to right, add; Combine variables to right, gen; Combine variables to right; Combine variables to left, add; Combine variables to left, sub; Combine variables to left, gen; ax+b=cx; ax+b=cx, move left; ax+b=cx+d, pos; ax+b=cx+d, neg; ax+b=cx+d, move right; ax+b=cx+d, move two; ax+b=cx+d, move two2; x+b=cx+d, pos; x+b=cx+d, neg; x+b=cx+d, move right; x+b=cx+d, move two; x+b=cx+d, move two2; ax+b=x+d, pos; ax+b=x+d, neg; ax+b=x+d, move right; ax+b=x+d, move two; ax+b=x+d, move two2; x+b=x+d, pos; x+b=x+d, neg; x+b=x+d, move right; x+b=x+d, move two; x+b=x+d, move two2}]~~[SkillRule: Remove constant; {ax+b=c, positive; ax+b=c, negative; x+a=b, positive; x+a=b, negative; [var expr]+[const expr]=[const expr], positive; [var expr]+[const expr]=[const expr], negative; [var expr]+[const expr]=[const expr], all; Combine constants to right; Combine constants to left; a-x=b, positive; a/x+b=c, positive; a/x+b=c, negative}]",247
+"[SkillRule: Consolidate vars, no coeff; CLT]",248
+"[SkillRule: Consolidate vars, no coeff; CLT]~~[SkillRule: Add/Subtract; [Typein Skill: {Isolate positive; Isolate negative; Remove constant; Consolidate vars, no coeff; Consolidate vars with coeff; Consolidate vars, any}]]",249
+"[SkillRule: Consolidate vars, no coeff; CLT]~~[SkillRule: Calculate negative coefficient; [Typein Skill: Make variable positive]]",250
+"[SkillRule: Consolidate vars, no coeff; CLT]~~[SkillRule: Consolidate vars, any; {Combine variables to right, sub; Combine variables to right, add; Combine variables to right, gen; Combine variables to right; Combine variables to left, add; Combine variables to left, sub; Combine variables to left, gen; ax+b=cx; ax+b=cx, move left; ax+b=cx+d, pos; ax+b=cx+d, neg; ax+b=cx+d, move right; ax+b=cx+d, move two; ax+b=cx+d, move two2; x+b=cx+d, pos; x+b=cx+d, neg; x+b=cx+d, move right; x+b=cx+d, move two; x+b=cx+d, move two2; ax+b=x+d, pos; ax+b=x+d, neg; ax+b=x+d, move right; ax+b=x+d, move two; ax+b=x+d, move two2; x+b=x+d, pos; x+b=x+d, neg; x+b=x+d, move right; x+b=x+d, move two; x+b=x+d, move two2}]",251
+"[SkillRule: Consolidate vars, no coeff; CLT]~~[SkillRule: Extract to consolidate vars; {factor; factorb; factorc; factord}]",252
+"[SkillRule: Consolidate vars, no coeff; CLT]~~[SkillRule: Select Combine Terms; CLT]",253
+"[SkillRule: Do Multiply - Whole nested; [Typein Skill: Select Multiply/Divide, nested]]",254
+"[SkillRule: Done?; {doneleft; doneright; done no solution; Done No Solution, domain exception; Done No Solution, range exception; done infinite solutions}]",255
+"[SkillRule: Done?; {doneleft; doneright; done no solution; Done No Solution, domain exception; Done No Solution, range exception; done infinite solutions}]~~[SkillRule: done infinite solutions; done infinite solutions]",256
+"[SkillRule: Done?; {doneleft; doneright; done no solution; Done No Solution, domain exception; Done No Solution, range exception; done infinite solutions}]~~[SkillRule: done no solutions; {done no solution; Done No Solution, domain exception; Done No Solution, range exception}]",257
+"[SkillRule: Eliminate Parens; {CLT nested; CLT nested, parens; Distribute Mult right; Distribute Mult left; (+/-x +/-a)/b=c, mult; (+/-x +/-a)*b=c, div; [var expr]/[const expr] = [const expr], multiply; Distribute Division left; Distribute Division right; Distribute both mult left; Distribute both mult right; Distribute both divide left; Distribute both divide right; Distribute subex}]",258
+"[SkillRule: Eliminate Parens; {CLT nested; CLT nested, parens; Distribute Mult right; Distribute Mult left; (+/-x +/-a)/b=c, mult; (+/-x +/-a)*b=c, div; [var expr]/[const expr] = [const expr], multiply; Distribute Division left; Distribute Division right; Distribute both mult left; Distribute both mult right; Distribute both divide left; Distribute both divide right; Distribute subex}]~~[SkillRule: Add/Subtract; [Typein Skill: {Isolate positive; Isolate negative; Remove constant; Consolidate vars, no coeff; Consolidate vars with coeff; Consolidate vars, any}]]~~[SkillRule: Consolidate vars with coeff; CLT]",259
+"[SkillRule: Eliminate Parens; {CLT nested; CLT nested, parens; Distribute Mult right; Distribute Mult left; (+/-x +/-a)/b=c, mult; (+/-x +/-a)*b=c, div; [var expr]/[const expr] = [const expr], multiply; Distribute Division left; Distribute Division right; Distribute both mult left; Distribute both mult right; Distribute both divide left; Distribute both divide right; Distribute subex}]~~[SkillRule: Calculate Eliminate Parens; [Typein Skill: Eliminate Parens]]",260
+"[SkillRule: Eliminate Parens; {CLT nested; CLT nested, parens; Distribute Mult right; Distribute Mult left; (+/-x +/-a)/b=c, mult; (+/-x +/-a)*b=c, div; [var expr]/[const expr] = [const expr], multiply; Distribute Division left; Distribute Division right; Distribute both mult left; Distribute both mult right; Distribute both divide left; Distribute both divide right; Distribute subex}]~~[SkillRule: Consolidate vars with coeff; CLT]",261
+"[SkillRule: Eliminate Parens; {CLT nested; CLT nested, parens; Distribute Mult right; Distribute Mult left; (+/-x +/-a)/b=c, mult; (+/-x +/-a)*b=c, div; [var expr]/[const expr] = [const expr], multiply; Distribute Division left; Distribute Division right; Distribute both mult left; Distribute both mult right; Distribute both divide left; Distribute both divide right; Distribute subex}]~~[SkillRule: Consolidate vars, no coeff; CLT]",262
+"[SkillRule: Eliminate Parens; {CLT nested; CLT nested, parens; Distribute Mult right; Distribute Mult left; (+/-x +/-a)/b=c, mult; (+/-x +/-a)*b=c, div; [var expr]/[const expr] = [const expr], multiply; Distribute Division left; Distribute Division right; Distribute both mult left; Distribute both mult right; Distribute both divide left; Distribute both divide right; Distribute subex}]~~[SkillRule: Multiply/Divide; [Typein Skill: {Remove coefficient; Variable in denominator}]]",263
+"[SkillRule: Eliminate Parens; {CLT nested; CLT nested, parens; Distribute Mult right; Distribute Mult left; (+/-x +/-a)/b=c, mult; (+/-x +/-a)*b=c, div; [var expr]/[const expr] = [const expr], multiply; Distribute Division left; Distribute Division right; Distribute both mult left; Distribute both mult right; Distribute both divide left; Distribute both divide right; Distribute subex}]~~[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]",264
+"[SkillRule: Eliminate Parens; {CLT nested; CLT nested, parens; Distribute Mult right; Distribute Mult left; (+/-x +/-a)/b=c, mult; (+/-x +/-a)*b=c, div; [var expr]/[const expr] = [const expr], multiply; Distribute Division left; Distribute Division right; Distribute both mult left; Distribute both mult right; Distribute both divide left; Distribute both divide right; Distribute subex}]~~[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Calculate Eliminate Parens; [Typein Skill: Eliminate Parens]]~~[SkillRule: Eliminate Parens; {[var expr]/[const expr] = [const expr], multiply; [var expr]*[const expr] = [const expr], divide}]",265
+"[SkillRule: Eliminate Parens; {CLT nested; CLT nested, parens; Distribute Mult right; Distribute Mult left; (+/-x +/-a)/b=c, mult; (+/-x +/-a)*b=c, div; [var expr]/[const expr] = [const expr], multiply; Distribute Division left; Distribute Division right; Distribute both mult left; Distribute both mult right; Distribute both divide left; Distribute both divide right; Distribute subex}]~~[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Consolidate vars with coeff; CLT]",266
+"[SkillRule: Eliminate Parens; {CLT nested; CLT nested, parens; Distribute Mult right; Distribute Mult left; (+/-x +/-a)/b=c, mult; (+/-x +/-a)*b=c, div; [var expr]/[const expr] = [const expr], multiply; Distribute Division left; Distribute Division right; Distribute both mult left; Distribute both mult right; Distribute both divide left; Distribute both divide right; Distribute subex}]~~[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Eliminate Parens; {[var expr]/[const expr] = [const expr], multiply; [var expr]*[const expr] = [const expr], divide}]",267
+"[SkillRule: Eliminate Parens; {CLT nested; CLT nested, parens; Distribute Mult right; Distribute Mult left; (+/-x +/-a)/b=c, mult; (+/-x +/-a)*b=c, div; [var expr]/[const expr] = [const expr], multiply; Distribute Division left; Distribute Division right; Distribute both mult left; Distribute both mult right; Distribute both divide left; Distribute both divide right; Distribute subex}]~~[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Make variable positive; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]",268
+"[SkillRule: Eliminate Parens; {CLT nested; CLT nested, parens; Distribute Mult right; Distribute Mult left; (+/-x +/-a)/b=c, mult; (+/-x +/-a)*b=c, div; [var expr]/[const expr] = [const expr], multiply; Distribute Division left; Distribute Division right; Distribute both mult left; Distribute both mult right; Distribute both divide left; Distribute both divide right; Distribute subex}]~~[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Make variable positive; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Eliminate Parens; {[var expr]/[const expr] = [const expr], multiply; [var expr]*[const expr] = [const expr], divide}]",269
+"[SkillRule: Eliminate Parens; {CLT nested; CLT nested, parens; Distribute Mult right; Distribute Mult left; (+/-x +/-a)/b=c, mult; (+/-x +/-a)*b=c, div; [var expr]/[const expr] = [const expr], multiply; Distribute Division left; Distribute Division right; Distribute both mult left; Distribute both mult right; Distribute both divide left; Distribute both divide right; Distribute subex}]~~[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Multiply/Divide; [Typein Skill: {Remove coefficient; Variable in denominator}]]",270
+"[SkillRule: Eliminate Parens; {CLT nested; CLT nested, parens; Distribute Mult right; Distribute Mult left; (+/-x +/-a)/b=c, mult; (+/-x +/-a)*b=c, div; [var expr]/[const expr] = [const expr], multiply; Distribute Division left; Distribute Division right; Distribute both mult left; Distribute both mult right; Distribute both divide left; Distribute both divide right; Distribute subex}]~~[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Variable in denominator; {a/x=[anything]; a/x=b; a/x=b, sophisticated}]",271
+"[SkillRule: Eliminate Parens; {CLT nested; CLT nested, parens; Distribute Mult right; Distribute Mult left; (+/-x +/-a)/b=c, mult; (+/-x +/-a)*b=c, div; [var expr]/[const expr] = [const expr], multiply; Distribute Division left; Distribute Division right; Distribute both mult left; Distribute both mult right; Distribute both divide left; Distribute both divide right; Distribute subex}]~~[SkillRule: Remove constant; {ax+b=c, positive; ax+b=c, negative; x+a=b, positive; x+a=b, negative; [var expr]+[const expr]=[const expr], positive; [var expr]+[const expr]=[const expr], negative; [var expr]+[const expr]=[const expr], all; Combine constants to right; Combine constants to left; a-x=b, positive; a/x+b=c, positive; a/x+b=c, negative}]",272
+"[SkillRule: Eliminate Parens; {CLT nested; CLT nested, parens; Distribute Mult right; Distribute Mult left; (+/-x +/-a)/b=c, mult; (+/-x +/-a)*b=c, div; [var expr]/[const expr] = [const expr], multiply; Distribute Division left; Distribute Division right; Distribute both mult left; Distribute both mult right; Distribute both divide left; Distribute both divide right; Distribute subex}]~~[SkillRule: Remove constant; {ax+b=c, positive; ax+b=c, negative; x+a=b, positive; x+a=b, negative; [var expr]+[const expr]=[const expr], positive; [var expr]+[const expr]=[const expr], negative; [var expr]+[const expr]=[const expr], all; Combine constants to right; Combine constants to left; a-x=b, positive; a/x+b=c, positive; a/x+b=c, negative}]~~[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]",273
+"[SkillRule: Eliminate Parens; {CLT nested; CLT nested, parens; Distribute Mult right; Distribute Mult left; (+/-x +/-a)/b=c, mult; (+/-x +/-a)*b=c, div; [var expr]/[const expr] = [const expr], multiply; Distribute Division left; Distribute Division right; Distribute both mult left; Distribute both mult right; Distribute both divide left; Distribute both divide right; Distribute subex}]~~[SkillRule: Select Eliminate Parens; {CLT nested; CLT nested, parens; Distribute Mult right; Distribute Mult left; Distribute subex}]",274
+"[SkillRule: Eliminate Parens; {CLT nested; CLT nested, parens; Distribute Mult right; Distribute Mult left; (+/-x +/-a)/b=c, mult; (+/-x +/-a)*b=c, div; [var expr]/[const expr] = [const expr], multiply; Distribute Division left; Distribute Division right; Distribute both mult left; Distribute both mult right; Distribute both divide left; Distribute both divide right; Distribute subex}]~~[SkillRule: Variable in denominator; {a/x=[anything]; a/x=b; a/x=b, sophisticated}]",275
+"[SkillRule: Eliminate Parens; {[var expr]/[const expr] = [const expr], multiply; [var expr]*[const expr] = [const expr], divide}]~~[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]",276
+[SkillRule: Extract to consolidate vars; {factor; factorb; factorc; factord}],277
+"[SkillRule: Extract to consolidate vars; {factor; factorb; factorc; factord}]~~[SkillRule: Remove constant; {ax+b=c, positive; ax+b=c, negative; x+a=b, positive; x+a=b, negative; [var expr]+[const expr]=[const expr], positive; [var expr]+[const expr]=[const expr], negative; [var expr]+[const expr]=[const expr], all; Combine constants to right; Combine constants to left; a-x=b, positive; a/x+b=c, positive; a/x+b=c, negative}]",278
+"[SkillRule: Isolate negative; x+a=b, negative]~~[SkillRule: Remove constant; {ax+b=c, positive; ax+b=c, negative; x+a=b, positive; x+a=b, negative; [var expr]+[const expr]=[const expr], positive; [var expr]+[const expr]=[const expr], negative; [var expr]+[const expr]=[const expr], all; Combine constants to right; Combine constants to left; a-x=b, positive; a/x+b=c, positive; a/x+b=c, negative}]",279
+"[SkillRule: Isolate positive; x+a=b, positive]~~[SkillRule: Remove constant; {ax+b=c, positive; ax+b=c, negative; x+a=b, positive; x+a=b, negative; [var expr]+[const expr]=[const expr], positive; [var expr]+[const expr]=[const expr], negative; [var expr]+[const expr]=[const expr], all; Combine constants to right; Combine constants to left; a-x=b, positive; a/x+b=c, positive; a/x+b=c, negative}]",280
+[SkillRule: Make variable positive; {add x in -x; move neg var to other side}],281
+"[SkillRule: Make variable positive; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]",282
+"[SkillRule: Make variable positive; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Remove negative coefficient; {ax/b=c, reciprocal; ax/b=c; ax=b; x/a=b}]",283
+[SkillRule: Multiply/Divide; [Typein Skill: {Remove coefficient; Variable in denominator}]],284
+"[SkillRule: Multiply/Divide; [Typein Skill: {Remove coefficient; Variable in denominator}]]~~[SkillRule: Consolidate vars, any; {Combine variables to right, sub; Combine variables to right, add; Combine variables to right, gen; Combine variables to right; Combine variables to left, add; Combine variables to left, sub; Combine variables to left, gen; ax+b=cx; ax+b=cx, move left; ax+b=cx+d, pos; ax+b=cx+d, neg; ax+b=cx+d, move right; ax+b=cx+d, move two; ax+b=cx+d, move two2; x+b=cx+d, pos; x+b=cx+d, neg; x+b=cx+d, move right; x+b=cx+d, move two; x+b=cx+d, move two2; ax+b=x+d, pos; ax+b=x+d, neg; ax+b=x+d, move right; ax+b=x+d, move two; ax+b=x+d, move two2; x+b=x+d, pos; x+b=x+d, neg; x+b=x+d, move right; x+b=x+d, move two; x+b=x+d, move two2}]",285
+"[SkillRule: Multiply/Divide; [Typein Skill: {Remove coefficient; Variable in denominator}]]~~[SkillRule: Select Eliminate Parens; {CLT nested; CLT nested, parens; Distribute Mult right; Distribute Mult left; Distribute subex}]",286
+[SkillRule: Multiply/Divide; [Typein Skill: {Remove coefficient; Variable in denominator}]]~~[SkillRule: invert-mult; {ivm}],287
+"[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]",288
+"[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Add/Subtract; [Typein Skill: {Isolate positive; Isolate negative; Remove constant; Consolidate vars, no coeff; Consolidate vars with coeff; Consolidate vars, any}]]",289
+"[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Add/Subtract; [Typein Skill: {Isolate positive; Isolate negative; Remove constant; Consolidate vars, no coeff; Consolidate vars with coeff; Consolidate vars, any}]]~~[SkillRule: Consolidate vars with coeff; CLT]",290
+"[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Calculate negative coefficient; [Typein Skill: Make variable positive]]",291
+"[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Consolidate vars with coeff; CLT]",292
+"[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Eliminate Parens; {CLT nested; CLT nested, parens; Distribute Mult right; Distribute Mult left; (+/-x +/-a)/b=c, mult; (+/-x +/-a)*b=c, div; [var expr]/[const expr] = [const expr], multiply; Distribute Division left; Distribute Division right; Distribute both mult left; Distribute both mult right; Distribute both divide left; Distribute both divide right; Distribute subex}]",293
+"[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Eliminate Parens; {[var expr]/[const expr] = [const expr], multiply; [var expr]*[const expr] = [const expr], divide}]",294
+"[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Eliminate Parens; {[var expr]/[const expr] = [const expr], multiply; [var expr]*[const expr] = [const expr], divide}]~~[SkillRule: Eliminate Parens; {CLT nested; CLT nested, parens; Distribute Mult right; Distribute Mult left; (+/-x +/-a)/b=c, mult; (+/-x +/-a)*b=c, div; [var expr]/[const expr] = [const expr], multiply; Distribute Division left; Distribute Division right; Distribute both mult left; Distribute both mult right; Distribute both divide left; Distribute both divide right; Distribute subex}]",295
+"[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Make variable positive; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]",296
+"[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Make variable positive; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Consolidate vars, no coeff; CLT]",297
+"[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Make variable positive; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Eliminate Parens; {[var expr]/[const expr] = [const expr], multiply; [var expr]*[const expr] = [const expr], divide}]",298
+"[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Multiply/Divide; [Typein Skill: {Remove coefficient; Variable in denominator}]]",299
+"[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Multiply/Divide; [Typein Skill: {Remove coefficient; Variable in denominator}]]~~[SkillRule: Select Eliminate Parens; {CLT nested; CLT nested, parens; Distribute Mult right; Distribute Mult left; Distribute subex}]",300
+"[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Remove constant; {ax+b=c, positive; ax+b=c, negative; x+a=b, positive; x+a=b, negative; [var expr]+[const expr]=[const expr], positive; [var expr]+[const expr]=[const expr], negative; [var expr]+[const expr]=[const expr], all; Combine constants to right; Combine constants to left; a-x=b, positive; a/x+b=c, positive; a/x+b=c, negative}]",301
+"[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Remove negative coefficient; {ax/b=c, reciprocal; ax/b=c; ax=b; x/a=b}]",302
+"[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Remove negative coefficient; {ax/b=c, reciprocal; ax/b=c; ax=b; x/a=b}]~~[SkillRule: Make variable positive; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]",303
+"[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Remove negative coefficient; {ax/b=c, reciprocal; ax/b=c; ax=b; x/a=b}]~~[SkillRule: Make variable positive; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Make variable positive; {add x in -x; move neg var to other side}]",304
+"[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Remove positive coefficient; {ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b}]",305
+"[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Select Eliminate Parens; {CLT nested; CLT nested, parens; Distribute Mult right; Distribute Mult left; Distribute subex}]",306
+"[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: ax+b=c, negative; ax+b=c, negative]~~[SkillRule: Remove constant; {ax+b=c, positive; ax+b=c, negative; x+a=b, positive; x+a=b, negative; [var expr]+[const expr]=[const expr], positive; [var expr]+[const expr]=[const expr], negative; [var expr]+[const expr]=[const expr], all; Combine constants to right; Combine constants to left; a-x=b, positive; a/x+b=c, positive; a/x+b=c, negative}]",307
+"[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: invert-mult; {ivm}]",308
+"[SkillRule: Remove constant; {ax+b=c, positive; ax+b=c, negative; x+a=b, positive; x+a=b, negative; [var expr]+[const expr]=[const expr], positive; [var expr]+[const expr]=[const expr], negative; [var expr]+[const expr]=[const expr], all; Combine constants to right; Combine constants to left; a-x=b, positive; a/x+b=c, positive; a/x+b=c, negative}]",309
+"[SkillRule: Remove constant; {ax+b=c, positive; ax+b=c, negative; x+a=b, positive; x+a=b, negative; [var expr]+[const expr]=[const expr], positive; [var expr]+[const expr]=[const expr], negative; [var expr]+[const expr]=[const expr], all; Combine constants to right; Combine constants to left; a-x=b, positive; a/x+b=c, positive; a/x+b=c, negative}]~~[SkillRule: Add/Subtract; [Typein Skill: {Isolate positive; Isolate negative; Remove constant; Consolidate vars, no coeff; Consolidate vars with coeff; Consolidate vars, any}]]",310
+"[SkillRule: Remove constant; {ax+b=c, positive; ax+b=c, negative; x+a=b, positive; x+a=b, negative; [var expr]+[const expr]=[const expr], positive; [var expr]+[const expr]=[const expr], negative; [var expr]+[const expr]=[const expr], all; Combine constants to right; Combine constants to left; a-x=b, positive; a/x+b=c, positive; a/x+b=c, negative}]~~[SkillRule: Consolidate vars with coeff; CLT]",311
+"[SkillRule: Remove constant; {ax+b=c, positive; ax+b=c, negative; x+a=b, positive; x+a=b, negative; [var expr]+[const expr]=[const expr], positive; [var expr]+[const expr]=[const expr], negative; [var expr]+[const expr]=[const expr], all; Combine constants to right; Combine constants to left; a-x=b, positive; a/x+b=c, positive; a/x+b=c, negative}]~~[SkillRule: Consolidate vars, any; {Combine variables to right, sub; Combine variables to right, add; Combine variables to right, gen; Combine variables to right; Combine variables to left, add; Combine variables to left, sub; Combine variables to left, gen; ax+b=cx; ax+b=cx, move left; ax+b=cx+d, pos; ax+b=cx+d, neg; ax+b=cx+d, move right; ax+b=cx+d, move two; ax+b=cx+d, move two2; x+b=cx+d, pos; x+b=cx+d, neg; x+b=cx+d, move right; x+b=cx+d, move two; x+b=cx+d, move two2; ax+b=x+d, pos; ax+b=x+d, neg; ax+b=x+d, move right; ax+b=x+d, move two; ax+b=x+d, move two2; x+b=x+d, pos; x+b=x+d, neg; x+b=x+d, move right; x+b=x+d, move two; x+b=x+d, move two2}]",312
+"[SkillRule: Remove constant; {ax+b=c, positive; ax+b=c, negative; x+a=b, positive; x+a=b, negative; [var expr]+[const expr]=[const expr], positive; [var expr]+[const expr]=[const expr], negative; [var expr]+[const expr]=[const expr], all; Combine constants to right; Combine constants to left; a-x=b, positive; a/x+b=c, positive; a/x+b=c, negative}]~~[SkillRule: Consolidate vars, no coeff; CLT]",313
+"[SkillRule: Remove constant; {ax+b=c, positive; ax+b=c, negative; x+a=b, positive; x+a=b, negative; [var expr]+[const expr]=[const expr], positive; [var expr]+[const expr]=[const expr], negative; [var expr]+[const expr]=[const expr], all; Combine constants to right; Combine constants to left; a-x=b, positive; a/x+b=c, positive; a/x+b=c, negative}]~~[SkillRule: Extract to consolidate vars; {factor; factorb; factorc; factord}]",314
+"[SkillRule: Remove constant; {ax+b=c, positive; ax+b=c, negative; x+a=b, positive; x+a=b, negative; [var expr]+[const expr]=[const expr], positive; [var expr]+[const expr]=[const expr], negative; [var expr]+[const expr]=[const expr], all; Combine constants to right; Combine constants to left; a-x=b, positive; a/x+b=c, positive; a/x+b=c, negative}]~~[SkillRule: Isolate negative; x+a=b, negative]",315
+"[SkillRule: Remove constant; {ax+b=c, positive; ax+b=c, negative; x+a=b, positive; x+a=b, negative; [var expr]+[const expr]=[const expr], positive; [var expr]+[const expr]=[const expr], negative; [var expr]+[const expr]=[const expr], all; Combine constants to right; Combine constants to left; a-x=b, positive; a/x+b=c, positive; a/x+b=c, negative}]~~[SkillRule: Isolate positive; x+a=b, positive]",316
+"[SkillRule: Remove constant; {ax+b=c, positive; ax+b=c, negative; x+a=b, positive; x+a=b, negative; [var expr]+[const expr]=[const expr], positive; [var expr]+[const expr]=[const expr], negative; [var expr]+[const expr]=[const expr], all; Combine constants to right; Combine constants to left; a-x=b, positive; a/x+b=c, positive; a/x+b=c, negative}]~~[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]",317
+"[SkillRule: Remove constant; {ax+b=c, positive; ax+b=c, negative; x+a=b, positive; x+a=b, negative; [var expr]+[const expr]=[const expr], positive; [var expr]+[const expr]=[const expr], negative; [var expr]+[const expr]=[const expr], all; Combine constants to right; Combine constants to left; a-x=b, positive; a/x+b=c, positive; a/x+b=c, negative}]~~[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Consolidate vars with coeff; CLT]",318
+"[SkillRule: Remove constant; {ax+b=c, positive; ax+b=c, negative; x+a=b, positive; x+a=b, negative; [var expr]+[const expr]=[const expr], positive; [var expr]+[const expr]=[const expr], negative; [var expr]+[const expr]=[const expr], all; Combine constants to right; Combine constants to left; a-x=b, positive; a/x+b=c, positive; a/x+b=c, negative}]~~[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Make variable positive; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]",319
+"[SkillRule: Remove constant; {ax+b=c, positive; ax+b=c, negative; x+a=b, positive; x+a=b, negative; [var expr]+[const expr]=[const expr], positive; [var expr]+[const expr]=[const expr], negative; [var expr]+[const expr]=[const expr], all; Combine constants to right; Combine constants to left; a-x=b, positive; a/x+b=c, positive; a/x+b=c, negative}]~~[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Make variable positive; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Consolidate vars, no coeff; CLT]",320
+"[SkillRule: Remove constant; {ax+b=c, positive; ax+b=c, negative; x+a=b, positive; x+a=b, negative; [var expr]+[const expr]=[const expr], positive; [var expr]+[const expr]=[const expr], negative; [var expr]+[const expr]=[const expr], all; Combine constants to right; Combine constants to left; a-x=b, positive; a/x+b=c, positive; a/x+b=c, negative}]~~[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: ax+b=c, negative; ax+b=c, negative]",321
+"[SkillRule: Remove constant; {ax+b=c, positive; ax+b=c, negative; x+a=b, positive; x+a=b, negative; [var expr]+[const expr]=[const expr], positive; [var expr]+[const expr]=[const expr], negative; [var expr]+[const expr]=[const expr], all; Combine constants to right; Combine constants to left; a-x=b, positive; a/x+b=c, positive; a/x+b=c, negative}]~~[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: ax+b=c, negative; ax+b=c, negative]~~[SkillRule: Make variable positive; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]",322
+"[SkillRule: Remove constant; {ax+b=c, positive; ax+b=c, negative; x+a=b, positive; x+a=b, negative; [var expr]+[const expr]=[const expr], positive; [var expr]+[const expr]=[const expr], negative; [var expr]+[const expr]=[const expr], all; Combine constants to right; Combine constants to left; a-x=b, positive; a/x+b=c, positive; a/x+b=c, negative}]~~[SkillRule: Variable in denominator; {a/x=[anything]; a/x=b; a/x=b, sophisticated}]",323
+"[SkillRule: Remove constant; {ax+b=c, positive; ax+b=c, negative; x+a=b, positive; x+a=b, negative; [var expr]+[const expr]=[const expr], positive; [var expr]+[const expr]=[const expr], negative; [var expr]+[const expr]=[const expr], all; Combine constants to right; Combine constants to left; a-x=b, positive; a/x+b=c, positive; a/x+b=c, negative}]~~[SkillRule: ax+b=c, negative; ax+b=c, negative]",324
+"[SkillRule: Remove negative coefficient; {ax/b=c, reciprocal; ax/b=c; ax=b; x/a=b}]~~[SkillRule: Make variable positive; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]~~[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]",325
+"[SkillRule: Remove negative coefficient; {ax/b=c, reciprocal; ax/b=c; ax=b; x/a=b}]~~[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]",326
+"[SkillRule: Remove positive coefficient; {ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b}]~~[SkillRule: Remove coefficient; {ax+b=c, divide; ax=b; [const expr]*[var fact] + [const expr] = [const expr], divide; [var expr]*[const expr] = [const expr], divide; a/b*x=c; a/b*x=c, reciprocal; ax/b=c, reciprocal; ax/b=c; x/a=b; ax=b; (+/-x +/-a)/b=c, mult; a=x*(b+c); a=x*(b-c); a=x*(b*c+d); x/a+b=c, multiply; [var expr]/[const expr] = [const expr], multiply}]",327
+"[SkillRule: Select Combine Terms; CLT]~~[SkillRule: Consolidate vars, no coeff; CLT]",328
+"[SkillRule: Select Eliminate Parens; {CLT nested; CLT nested, parens; Distribute Mult right; Distribute Mult left; Distribute subex}]",329
+"[SkillRule: Select Eliminate Parens; {CLT nested; CLT nested, parens; Distribute Mult right; Distribute Mult left; Distribute subex}]~~[SkillRule: Apply Exponent; {Expand Exponents; eval radical; Expand Exponents, radical}]",330
+"[SkillRule: Select Eliminate Parens; {CLT nested; CLT nested, parens; Distribute Mult right; Distribute Mult left; Distribute subex}]~~[SkillRule: Eliminate Parens; {CLT nested; CLT nested, parens; Distribute Mult right; Distribute Mult left; (+/-x +/-a)/b=c, mult; (+/-x +/-a)*b=c, div; [var expr]/[const expr] = [const expr], multiply; Distribute Division left; Distribute Division right; Distribute both mult left; Distribute both mult right; Distribute both divide left; Distribute both divide right; Distribute subex}]",331
+"[SkillRule: Select Multiply/Divide, nested; {MT; MT no fraction coeff}]",332
+[SkillRule: Select Multiply; {MT; MT no fraction coeff}],333
+"[SkillRule: Variable in denominator; {a/x=[anything]; a/x=b; a/x=b, sophisticated}]",334
+"[SkillRule: ax+b=c, negative; ax+b=c, negative]~~[SkillRule: Remove constant; {ax+b=c, positive; ax+b=c, negative; x+a=b, positive; x+a=b, negative; [var expr]+[const expr]=[const expr], positive; [var expr]+[const expr]=[const expr], negative; [var expr]+[const expr]=[const expr], all; Combine constants to right; Combine constants to left; a-x=b, positive; a/x+b=c, positive; a/x+b=c, negative}]",335
+[SkillRule: invert-mult; {ivm}],336
+combine-like-terms-r-sp,337
+combine-like-terms-sp,338
+combine-like-terms-sp~~distribute-sp,339
+combine-like-terms-sp~~factor-sp,340
+combine-like-terms-sp~~perform-mult-r-sp,341
+combine-like-terms-sp~~perform-mult-sp,342
+combine-like-terms-sp~~perform-mult-sp~~distribute-sp,343
+combine-like-terms-sp~~perform-mult-sp~~distribute-sp~~simplify-fractions-sp,344
+combine-like-terms-sp~~perform-mult-sp~~perform-mult-r-sp,345
+combine-like-terms-sp~~perform-mult-sp~~perform-mult-r-sp~~simplify-fractions-sp,346
+combine-like-terms-sp~~perform-mult-sp~~perform-mult-whole-sp,347
+combine-like-terms-sp~~perform-mult-whole-sp,348
+combine-like-terms-sp~~perform-mult-whole-sp~~distribute-sp,349
+combine-like-terms-sp~~simplify-fractions-sp,350
+combine-like-terms-whole-sp~~perform-mult-sp,351
+distribute-sp,352
+distribute-sp~~combine-like-terms-sp,353
+distribute-sp~~combine-like-terms-sp~~factor-sp,354
+distribute-sp~~combine-like-terms-sp~~perform-mult-r-sp,355
+distribute-sp~~combine-like-terms-sp~~perform-mult-sp,356
+distribute-sp~~combine-like-terms-sp~~perform-mult-sp~~combine-like-terms-whole-sp,357
+distribute-sp~~combine-like-terms-sp~~perform-mult-sp~~combine-like-terms-whole-sp~~perform-mult-whole-sp,358
+distribute-sp~~combine-like-terms-sp~~perform-mult-sp~~perform-mult-r-sp,359
+distribute-sp~~combine-like-terms-sp~~perform-mult-sp~~perform-mult-r-sp~~combine-like-terms-r-sp,360
+distribute-sp~~combine-like-terms-sp~~perform-mult-sp~~perform-mult-whole-sp,361
+distribute-sp~~combine-like-terms-sp~~perform-mult-whole-sp,362
+distribute-sp~~factor-sp,363
+distribute-sp~~perform-mult-r-sp,364
+distribute-sp~~perform-mult-r-sp~~combine-like-terms-r-sp,365
+distribute-sp~~perform-mult-r-sp~~factor-sp,366
+distribute-sp~~perform-mult-r-sp~~factor-sp~~combine-like-terms-r-sp,367
+distribute-sp~~perform-mult-sp,368
+distribute-sp~~perform-mult-sp~~combine-like-terms-whole-sp,369
+distribute-sp~~perform-mult-sp~~combine-like-terms-whole-sp~~perform-mult-whole-sp,370
+distribute-sp~~perform-mult-sp~~perform-mult-r-sp,371
+distribute-sp~~simplify-fractions-sp,372
+distribute-sp~~simplify-fractions-sp~~combine-like-terms-sp,373
+distribute-sp~~simplify-fractions-sp~~combine-like-terms-sp~~factor-sp,374
+distribute-sp~~simplify-fractions-sp~~combine-like-terms-sp~~perform-mult-r-sp,375
+distribute-sp~~simplify-fractions-sp~~combine-like-terms-sp~~perform-mult-r-sp~~combine-like-terms-r-sp,376
+distribute-sp~~simplify-fractions-sp~~combine-like-terms-sp~~perform-mult-r-sp~~factor-sp,377
+distribute-sp~~simplify-fractions-sp~~combine-like-terms-sp~~perform-mult-sp,378
+distribute-sp~~simplify-fractions-sp~~combine-like-terms-sp~~perform-mult-sp~~factor-sp,379
+distribute-sp~~simplify-fractions-sp~~combine-like-terms-sp~~perform-mult-sp~~perform-mult-r-sp,380
+distribute-sp~~simplify-fractions-sp~~combine-like-terms-sp~~perform-mult-sp~~perform-mult-r-sp~~combine-like-terms-r-sp,381
+distribute-sp~~simplify-fractions-sp~~combine-like-terms-sp~~perform-mult-sp~~perform-mult-r-sp~~factor-sp,382
+distribute-sp~~simplify-fractions-sp~~combine-like-terms-sp~~perform-mult-sp~~perform-mult-r-sp~~factor-sp~~combine-like-terms-r-sp,383
+distribute-sp~~simplify-fractions-sp~~factor-sp,384
+distribute-sp~~simplify-fractions-sp~~perform-mult-r-sp,385
+distribute-sp~~simplify-fractions-sp~~perform-mult-r-sp~~combine-like-terms-r-sp,386
+distribute-sp~~simplify-fractions-sp~~perform-mult-r-sp~~factor-sp,387
+distribute-sp~~simplify-fractions-sp~~perform-mult-sp,388
+distribute-sp~~simplify-fractions-sp~~perform-mult-sp~~factor-sp,389
+distribute-sp~~simplify-fractions-sp~~perform-mult-sp~~perform-mult-r-sp,390
+distribute-sp~~simplify-fractions-sp~~perform-mult-sp~~perform-mult-r-sp~~combine-like-terms-r-sp,391
+distribute-sp~~simplify-fractions-sp~~perform-mult-sp~~perform-mult-r-sp~~factor-sp,392
+factor-quadratic-sp,393
+factor-sp,394
+factor-sp~~combine-like-terms-sp,395
+factor-sp~~simplify-fractions-sp,396
+perform-mult-r-sp,397
+perform-mult-r-sp~~combine-like-terms-sp,398
+perform-mult-r-sp~~distribute-sp~~simplify-fractions-sp,399
+perform-mult-r-sp~~distribute-sp~~simplify-fractions-sp~~combine-like-terms-sp~~perform-mult-sp,400
+perform-mult-r-sp~~factor-sp~~distribute-sp~~simplify-fractions-sp~~perform-mult-sp,401
+perform-mult-r-sp~~simplify-fractions-sp~~combine-like-terms-sp,402
+perform-mult-r-sp~~simplify-fractions-sp~~combine-like-terms-sp~~perform-mult-sp,403
+perform-mult-r-sp~~simplify-fractions-sp~~perform-mult-sp,404
+perform-mult-row2-sp,405
+perform-mult-sp,406
+perform-mult-sp~~combine-like-terms-sp,407
+perform-mult-sp~~combine-like-terms-whole-sp,408
+perform-mult-sp~~combine-like-terms-whole-sp~~distribute-sp,409
+perform-mult-sp~~distribute-sp,410
+perform-mult-sp~~perform-mult-r-sp,411
+perform-mult-sp~~perform-mult-r-sp~~combine-like-terms-r-sp,412
+perform-mult-sp~~perform-mult-r-sp~~distribute-sp~~simplify-fractions-sp~~combine-like-terms-sp,413
+perform-mult-sp~~perform-mult-r-sp~~simplify-fractions-sp~~combine-like-terms-sp,414
+perform-mult-whole-sp~~combine-like-terms-sp,415
+perform-mult-whole-sp~~distribute-sp~~combine-like-terms-sp,416
+qft-den-sp,417
+qft-num1-sp,418
+qft-num2-sp,419
+simplify-fractions-sp,420
+simplify-fractions-sp~~combine-like-terms-sp,421
+simplify-fractions-sp~~combine-like-terms-sp~~combine-like-terms-r-sp,422
+simplify-fractions-sp~~combine-like-terms-sp~~distribute-sp,423
+simplify-fractions-sp~~combine-like-terms-sp~~factor-sp,424
+simplify-fractions-sp~~combine-like-terms-sp~~perform-mult-r-sp,425
+simplify-fractions-sp~~combine-like-terms-sp~~perform-mult-sp,426
+simplify-fractions-sp~~combine-like-terms-sp~~perform-mult-sp~~combine-like-terms-r-sp,427
+simplify-fractions-sp~~combine-like-terms-sp~~perform-mult-sp~~factor-sp,428
+simplify-fractions-sp~~combine-like-terms-sp~~perform-mult-sp~~perform-mult-r-sp,429
+simplify-fractions-sp~~factor-sp,430
+simplify-fractions-sp~~perform-mult-r-sp,431
+simplify-fractions-sp~~perform-mult-r-sp~~factor-sp,432
+simplify-fractions-sp~~perform-mult-sp,433
+simplify-fractions-sp~~perform-mult-sp~~perform-mult-r-sp,434
+simplify-fractions-sp~~perform-mult-sp~~perform-mult-r-sp~~factor-sp,435

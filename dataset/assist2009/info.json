@@ -1,0 +1,15 @@
+{
+    "name": "assist2009",
+    "user_num": 4029,
+    "problem_num": 16888,
+    "skill_num": 137,
+    "group_num": 16,
+    "org_max_len": 1261,
+    "min_len": 10,
+    "min_len_max_user_num": -1,
+    "max_user_num": -1,
+    "min_skill_inters": -1,
+    "min_problem_inters": -1,
+    "test_frac": 0.2,
+    "folds": 5
+}
